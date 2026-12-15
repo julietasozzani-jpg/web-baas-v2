@@ -216,7 +216,14 @@ document.addEventListener('DOMContentLoaded', () => {
   const metricCounters = Array.from(document.querySelectorAll('[data-count-target]'));
   if (metricCounters.length && !prefersReducedMotion && 'IntersectionObserver' in window) {
     const COUNT_DURATION = 1600;
-    const metricsGrid = metricCounters[0].closest('.metrics-grid') || metricCounters[0];
+    const metricsTrigger = metricCounters[0].closest('.metrics-grid') || metricCounters[0].closest('section') || metricCounters[0];
+    let hasAnimatedMetrics = false;
+
+    // Pre-initialize counters to 0 so they count up cleanly once scrolled into view
+    metricCounters.forEach((el) => {
+      const prefix = el.dataset.countPrefix || '';
+      el.textContent = `${prefix}0`;
+    });
 
     const animateCounter = (el) => {
       const target = Number(el.dataset.countTarget);
@@ -227,7 +234,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const elapsed = now - startTime;
         const progress = Math.min(1, elapsed / COUNT_DURATION);
         const eased = 1 - Math.pow(1 - progress, 3); // ease-out cubic
-        const current = Math.round(eased * target);
+        const current = progress < 1 ? Math.floor(eased * target) : target;
         el.textContent = `${prefix}${current}`;
 
         if (progress < 1) {
@@ -237,22 +244,25 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       };
 
-      el.textContent = `${prefix}0`;
       window.requestAnimationFrame(step);
     };
 
     const metricsObserver = new IntersectionObserver((entries, obs) => {
       entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          metricCounters.forEach(animateCounter);
-          obs.unobserve(entry.target);
+        if (entry.isIntersecting && !hasAnimatedMetrics) {
+          hasAnimatedMetrics = true;
+          obs.disconnect();
+          window.setTimeout(() => {
+            metricCounters.forEach(animateCounter);
+          }, 180);
         }
       });
     }, {
-      threshold: 0.35
+      threshold: 0.25,
+      rootMargin: '0px 0px -60px 0px'
     });
 
-    metricsObserver.observe(metricsGrid);
+    metricsObserver.observe(metricsTrigger);
   }
 
   // ------------------------------------------------------------------------
