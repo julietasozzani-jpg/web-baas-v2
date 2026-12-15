@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empresas — BaaS | Board as a Service</title>
+  <meta name="description" content="Sumá a tu board el criterio que el momento exige. Talento C-level a tu medida, en la dedicación justa y a una fracción del costo de una estructura full-time.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="BaaS | Board as a Service - Inicio">
+        <img
+          src="./Brand/LOGOS_logo-horizontal-principal-claro.svg"
+          alt="BaaS | Board as a Service"
+          class="brand-logo brand-logo--header"
+        >
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="index.html#que-hacemos" class="nav-link">Qué hacemos</a>
+        <a href="empresas.html" class="nav-link is-current" aria-current="page">Empresas</a>
+        <a href="talentos.html" class="nav-link">Talentos</a>
+        <a href="index.html#como-trabajamos" class="nav-link">Cómo trabajamos</a>
+        <a href="index.html#quienes-somos" class="nav-link">Quiénes somos</a>
+        <a href="index.html?tab=empresas#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="index.html?tab=empresas#contacto" class="nav-cta">
+          <span>Hablemos</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <div class="mobile-nav__inner">
+        <a href="index.html" class="mobile-nav__link">Inicio</a>
+        <a href="index.html#que-hacemos" class="mobile-nav__link">Qué hacemos</a>
+        <a href="empresas.html" class="mobile-nav__link">Empresas</a>
+        <a href="talentos.html" class="mobile-nav__link">Talentos</a>
+        <a href="index.html#como-trabajamos" class="mobile-nav__link">Cómo trabajamos</a>
+        <a href="index.html#quienes-somos" class="mobile-nav__link">Quiénes somos</a>
+        <a href="index.html?tab=empresas#contacto" class="mobile-nav__link">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO EMPRESAS -->
+    <section class="subpage-hero" id="inicio">
+      <div class="subpage-hero__media" aria-hidden="true">
+        <img src="./Brand/img-01.jpeg" alt="" class="subpage-hero__img" data-parallax-img>
+        <div class="subpage-hero__tint"></div>
+        <div class="subpage-hero__pattern"></div>
+      </div>
+
+      <div class="container subpage-hero__content">
+        <div class="section-meta section-meta--light">
+          <span class="section-index">Empresas</span>
+          <span class="section-label">Para quien dirige</span>
+        </div>
+
+        <h1 class="subpage-hero__title">
+          Sumá a tu board el criterio que <span class="text-gold">el momento exige.</span>
+        </h1>
+
+        <p class="subpage-hero__lead">
+          Talento C-level a tu medida, en la dedicación justa y a una fracción del costo de una estructura full-time. Acompañamos cada decisión hasta verla cumplida. Vos seguís al frente.
+        </p>
+
+        <div class="subpage-hero__actions">
+          <a href="index.html?tab=empresas#contacto" class="btn btn--gold">Hablemos →</a>
+          <a href="#segmentos" class="btn btn--outline-light">Elegí tu momento →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUÉ CAMBIA: TABLA DE / A -->
+    <section class="de-a-section section-light" id="que-cambia">
+      <div class="section-bg-blanco" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <div class="section-meta">
+              <span class="section-index">01</span>
+              <span class="section-label">Transformación verificable</span>
+            </div>
+            <h2 class="section-title">Qué cambia cuando BaaS se sienta a tu mesa.</h2>
+          </div>
+          <div>
+            <p class="lead-text">
+              Cada par nombra un cambio concreto en tu forma de decidir, dar seguimiento y sostener el rumbo.
+            </p>
+          </div>
+        </div>
+
+        <div class="de-a-table reveal-up" style="--delay: 0.1s">
+          <div class="de-a-row de-a-row--head" aria-hidden="true">
+            <div class="de-a-col de-a-col--de">De</div>
+            <div class="de-a-col de-a-col--a">A</div>
+          </div>
+
+          <div class="de-a-row">
+            <div class="de-a-col de-a-col--de">
+              <span class="de-a-mobile-label">De</span>
+              <p>Enterarte tarde de lo que se trabó.</p>
+            </div>
+            <div class="de-a-col de-a-col--a">
+              <span class="de-a-mobile-label">A</span>
+              <p>Ver el avance mientras todavía podés corregir.</p>
+            </div>
+          </div>
+
+          <div class="de-a-row">
+            <div class="de-a-col de-a-col--de">
+              <span class="de-a-mobile-label">De</span>
+              <p>Decisiones que se diluyen en la urgencia.</p>
+            </div>
+            <div class="de-a-col de-a-col--a">
+              <span class="de-a-mobile-label">A</span>
+              <p>Cada decisión con responsable, fecha y revisión semanal.</p>
+            </div>
+          </div>
+
+          <div class="de-a-row">
+            <div class="de-a-col de-a-col--de">
+              <span class="de-a-mobile-label">De</span>
+              <p>Un C-level que no estaba a tu alcance.</p>
+            </div>
+            <div class="de-a-col de-a-col--a">
+              <span class="de-a-mobile-label">A</span>
+              <p>Ese mismo criterio, en la dedicación justa y a una fracción del costo.</p>
+            </div>
+          </div>
+
+          <div class="de-a-row">
+            <div class="de-a-col de-a-col--de">
+              <span class="de-a-mobile-label">De</span>
+              <p>Una mesa armada para otro momento.</p>
+            </div>
+            <div class="de-a-col de-a-col--a">
+              <span class="de-a-mobile-label">A</span>
+              <p>Una mesa que se recompone según los desafíos de hoy, sin sumar estructura fija.</p>
+            </div>
+          </div>
+
+          <div class="de-a-row">
+            <div class="de-a-col de-a-col--de">
+              <span class="de-a-mobile-label">De</span>
+              <p>Un crecimiento que depende de tu agenda.</p>
+            </div>
+            <div class="de-a-col de-a-col--a">
+              <span class="de-a-mobile-label">A</span>
+              <p>Más capacidad de dirigir y de crecer.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="closing-statement reveal-up">
+          <p>Multiplicá tu capacidad de <span>dirigir y de crecer.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CADA ORGANIZACIÓN LLEGA CON SU MOMENTO (4 SEGMENTOS) -->
+    <section class="segments-section section-dark" id="segmentos">
+      <div class="section-bg-mosaico" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <div class="section-meta section-meta--light">
+              <span class="section-index">02</span>
+              <span class="section-label">Segmentos</span>
+            </div>
+            <h2 class="section-title section-title--light">
+              Cada organización llega con su momento.
+            </h2>
+          </div>
+          <div>
+            <p class="lead-text lead-text--light">
+              El servicio se adapta al tamaño, al recorrido, a la historia y a la problemática de cada organización. Elegí la que más se parece a la tuya.
+            </p>
+          </div>
+        </div>
+
+        <div class="segments-grid reveal-up" style="--delay: 0.12s">
+          <!-- 1. PyMEs -->
+          <article class="segment-card">
+            <div class="segment-card__top">
+              <span class="segment-card__tag">PyMEs de 20 a 500 personas</span>
+              <span class="segment-card__num">01</span>
+            </div>
+            <h3 class="segment-card__title">Sumá a tu mesa chica el criterio que te falta.</h3>
+            <div class="segment-card__block">
+              <span>Lo que necesitás</span>
+              <p>Dejar de enterarte tarde de lo que pasa, sin sentir que perdés el control.</p>
+            </div>
+            <div class="segment-card__block">
+              <span>Por dónde entramos</span>
+              <p>Por el acceso a una dirección senior que antes parecía impensada. Compartís información de a poco y ves enseguida para qué sirve. Cada decisión, un hito con responsable y fecha.</p>
+            </div>
+            <div class="segment-card__footer">
+              <span>Líneas sugeridas</span>
+              <div class="segment-card__links">
+                <a href="index.html#cuatro-lineas">Advisory Board</a>
+                <span aria-hidden="true">·</span>
+                <a href="index.html#cuatro-lineas">Fractional Executives</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Empresas familiares -->
+          <article class="segment-card">
+            <div class="segment-card__top">
+              <span class="segment-card__tag">Empresas familiares</span>
+              <span class="segment-card__num">02</span>
+            </div>
+            <h3 class="segment-card__title">Profesionalizar sin perder el alma del negocio.</h3>
+            <div class="segment-card__block">
+              <span>Lo que necesitás</span>
+              <p>Continuidad del legado y reglas claras entre quienes comparten apellido.</p>
+            </div>
+            <div class="segment-card__block">
+              <span>Por dónde entramos</span>
+              <p>Por la sucesión y el orden, con capacidad técnica que dé resultados. En una empresa familiar, saber llevar una conversación delicada entre socios o entre hermanos vale tanto como cualquier método.</p>
+            </div>
+            <div class="segment-card__footer">
+              <span>Líneas sugeridas</span>
+              <div class="segment-card__links">
+                <a href="index.html#cuatro-lineas">Advisory Board</a>
+                <span aria-hidden="true">·</span>
+                <a href="index.html#cuatro-lineas">Independent Board Members</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Scaleups -->
+          <article class="segment-card">
+            <div class="segment-card__top">
+              <span class="segment-card__tag">Scaleups post Serie A/B</span>
+              <span class="segment-card__num">03</span>
+            </div>
+            <h3 class="segment-card__title">Un gobierno que le da confianza a quien tiene que decidir si invierte.</h3>
+            <div class="segment-card__block">
+              <span>Lo que necesitás</span>
+              <p>Credibilidad ante inversores y velocidad para no perder la ventana.</p>
+            </div>
+            <div class="segment-card__block">
+              <span>Por dónde entramos</span>
+              <p>Por el gobierno y el reporting, con talento que ejecuta, no que solo aconseja. Un board respetado es señal de madurez y una ventaja en cualquier due diligence.</p>
+            </div>
+            <div class="segment-card__footer">
+              <span>Líneas sugeridas</span>
+              <div class="segment-card__links">
+                <a href="index.html#cuatro-lineas">Fractional Executives</a>
+                <span aria-hidden="true">·</span>
+                <a href="index.html#cuatro-lineas">Independent Board Members</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Grandes empresas -->
+          <article class="segment-card">
+            <div class="segment-card__top">
+              <span class="segment-card__tag">Grandes empresas y corporaciones</span>
+              <span class="segment-card__num">04</span>
+            </div>
+            <h3 class="segment-card__title">El criterio que falta, sin sumar estructura fija.</h3>
+            <div class="segment-card__block">
+              <span>Lo que necesitás</span>
+              <p>Un directorio con las capacidades que los desafíos actuales exigen, y agilidad para responder.</p>
+            </div>
+            <div class="segment-card__block">
+              <span>Por dónde entramos</span>
+              <p>Por directores independientes y expertos por industria, on demand. Criterio independiente y una elección defendible ante accionistas y reguladores.</p>
+            </div>
+            <div class="segment-card__footer">
+              <span>Líneas sugeridas</span>
+              <div class="segment-card__links">
+                <a href="index.html#cuatro-lineas">Independent Board Members</a>
+                <span aria-hidden="true">·</span>
+                <a href="index.html#cuatro-lineas">Industry Expert Pools</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO EMPEZAMOS (4 PASOS SIN NOTA PENDIENTE) -->
+    <section class="methodology section-light" id="como-empezamos">
+      <div class="container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <div class="section-meta">
+              <span class="section-index">03</span>
+              <span class="section-label">Primeros pasos</span>
+            </div>
+            <h2 class="section-title">Cómo empezamos.</h2>
+          </div>
+          <div>
+            <p class="lead-text">
+              Un recorrido claro, de menor a mayor, para que veas desde el primer encuentro cómo se ordena tu mesa.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards-grid cards-grid--4 reveal-up" style="--delay: 0.1s">
+          <article class="plus-card plus-card--light" data-plus-card tabindex="0" role="button" aria-expanded="false">
+            <div class="plus-card__head">
+              <span class="plus-card__num">01</span>
+              <span class="plus-card__icon" aria-hidden="true">+</span>
+            </div>
+            <h3 class="plus-card__title">Una primera conversación</h3>
+            <div class="plus-card__body">
+              <div class="plus-card__body-inner">
+                <p>Nos contás qué decisiones tenés por delante y qué te está costando sostener.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="plus-card plus-card--light" data-plus-card tabindex="0" role="button" aria-expanded="false">
+            <div class="plus-card__head">
+              <span class="plus-card__num">02</span>
+              <span class="plus-card__icon" aria-hidden="true">+</span>
+            </div>
+            <h3 class="plus-card__title">Definimos el desafío</h3>
+            <div class="plus-card__body">
+              <div class="plus-card__body-inner">
+                <p>Acordamos objetivos y KPIs claros. Sin metas no hay ejecución que acompañar.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="plus-card plus-card--light" data-plus-card tabindex="0" role="button" aria-expanded="false">
+            <div class="plus-card__head">
+              <span class="plus-card__num">03</span>
+              <span class="plus-card__icon" aria-hidden="true">+</span>
+            </div>
+            <h3 class="plus-card__title">Te proponemos la mesa</h3>
+            <div class="plus-card__body">
+              <div class="plus-card__body-inner">
+                <p>Qué líneas, qué perfiles, en qué dedicación y por cuánto tiempo.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="plus-card plus-card--light" data-plus-card tabindex="0" role="button" aria-expanded="false">
+            <div class="plus-card__head">
+              <span class="plus-card__num">04</span>
+              <span class="plus-card__icon" aria-hidden="true">+</span>
+            </div>
+            <h3 class="plus-card__title">Empezamos, con el tablero desde el día uno</h3>
+            <div class="plus-card__body">
+              <div class="plus-card__body-inner">
+                <p>La cadencia arranca la primera semana. El avance se ve desde el principio.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- PUENTE EMPRESAS -->
+        <div class="bridge-box reveal-up">
+          <p class="bridge-box__question">¿Qué decisión de este año todavía no está ocurriendo?</p>
+          <a href="index.html?tab=empresas#contacto" class="btn btn--gold">Contanos →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs DE EMPRESAS (Con "¿Pierdo el control de mi empresa?" en primer lugar) -->
+    <section class="faq section-light faq--tinted" id="preguntas-empresas">
+      <div class="container">
+        <div class="faq__header reveal-up">
+          <div>
+            <div class="section-meta">
+              <span class="section-index">04</span>
+              <span class="section-label">Preguntas frecuentes · Empresas</span>
+            </div>
+            <h2 class="section-title">Las dudas clave, sin vueltas.</h2>
+          </div>
+        </div>
+
+        <div class="accordion-stack reveal-up" style="--delay: 0.1s">
+          <div class="accordion-item accordion-item--light is-open" data-accordion>
+            <button type="button" class="accordion-trigger" aria-expanded="true">
+              <span class="accordion-title">¿Pierdo el control de mi empresa?</span>
+              <span class="accordion-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <p>No. La cabecera es de quien dirige: venimos a sentarnos al board, no a ocupar tu lugar. No te sacamos la libertad ni la responsabilidad de dirigir: te sumamos criterio y visibilidad. Y la información la pedimos de a poco, con retorno visible.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item accordion-item--light" data-accordion>
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-title">¿Cómo se arma un board a medida?</span>
+              <span class="accordion-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <p>Partimos del desafío, no del organigrama. Entendemos qué decisiones tenés por delante, qué capacidades le faltan hoy a tu mesa y en qué dedicación. Con eso combinamos una o varias líneas y elegimos a quién sentar.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item accordion-item--light" data-accordion>
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-title">¿Quiénes se sientan en el board?</span>
+              <span class="accordion-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <p>Ejecutivos y directores con trayectoria real de conducción y capacidad técnica probada para el desafío concreto de tu empresa. Los elegimos por lo que pueden hacer, no por el vínculo que da tranquilidad.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item accordion-item--light" data-accordion>
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-title">¿Cómo se sigue lo que se decidió?</span>
+              <span class="accordion-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <p>Cada decisión se convierte en un hito con responsable y fecha, y se revisa todas las semanas. El tablero muestra el avance y advierte las desviaciones mientras todavía se pueden corregir.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item accordion-item--light" data-accordion>
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-title">¿Cuánto cuesta un directorio a medida?</span>
+              <span class="accordion-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <p>Depende de la línea, la dedicación y el tiempo. En todos los casos es una fracción del costo de sumar esa misma capacidad en forma full-time, y solo por el período en que la necesitás. Por eso empresas que nunca pudieron sumar un C-level full-time hoy pueden tenerlo en su mesa. Lo definimos juntos en la primera conversación.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item accordion-item--light" data-accordion>
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-title">¿Prometen resultados?</span>
+              <span class="accordion-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <p>Prometemos que lo decidido ocurra. El resultado del negocio depende de la organización entera; del seguimiento que lleva cada decisión hasta el final, respondemos nosotros.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item accordion-item--light" data-accordion>
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-title">¿Trabajan con empresas de mi tamaño?</span>
+              <span class="accordion-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <p>Trabajamos con PyMEs de 20 a 500 personas, empresas familiares, scaleups y grandes corporaciones. El servicio se adapta al tamaño, al recorrido, a la historia y a la problemática de cada organización.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img
+          src="./Brand/LOGOS_logo-horizontal-principal-claro.svg"
+          alt="BaaS | Board as a Service"
+          class="brand-logo brand-logo--footer"
+        >
+        <p class="footer__signature"><strong>BaaS</strong> | Board as a Service, — Que lo decidido, ocurra.</p>
+      </div>
+
+      <div class="footer__nav-col">
+        <div class="footer__links">
+          <a href="index.html#que-hacemos">Qué hacemos</a>
+          <a href="empresas.html">Empresas</a>
+          <a href="talentos.html">Talento</a>
+          <a href="index.html#como-trabajamos">Cómo trabajamos</a>
+          <a href="index.html#quienes-somos">Quiénes somos</a>
+          <a href="index.html?tab=empresas#contacto">Contacto</a>
+        </div>
+        <div class="footer__channels">
+          <a href="mailto:hola@baasboard.com">Email</a>
+          <span aria-hidden="true">·</span>
+          <a href="index.html?tab=empresas#contacto">WhatsApp</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="currentYear"></span> BaaS | Board as a Service. Todos los derechos reservados.</p>
+      <div class="footer__legal">
+        <a href="#footer">Política de privacidad</a>
+        <span aria-hidden="true">·</span>
+        <a href="#footer">Términos de uso</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talentos — BaaS | Board as a Service</title>
+  <meta name="description" content="Hay desafíos que tu carrera ya no te propone. Nosotros, sí. Convocamos a ejecutivos y directores con experiencia real de conducción.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="BaaS | Board as a Service - Inicio">
+        <img
+          src="./Brand/LOGOS_logo-horizontal-principal-claro.svg"
+          alt="BaaS | Board as a Service"
+          class="brand-logo brand-logo--header"
+        >
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="index.html#que-hacemos" class="nav-link">Qué hacemos</a>
+        <a href="empresas.html" class="nav-link">Empresas</a>
+        <a href="talentos.html" class="nav-link is-current" aria-current="page">Talentos</a>
+        <a href="index.html#como-trabajamos" class="nav-link">Cómo trabajamos</a>
+        <a href="index.html#quienes-somos" class="nav-link">Quiénes somos</a>
+        <a href="index.html?tab=talento#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="index.html?tab=talento#contacto" class="nav-cta">
+          <span>Hablemos</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <div class="mobile-nav__inner">
+        <a href="index.html" class="mobile-nav__link">Inicio</a>
+        <a href="index.html#que-hacemos" class="mobile-nav__link">Qué hacemos</a>
+        <a href="empresas.html" class="mobile-nav__link">Empresas</a>
+        <a href="talentos.html" class="mobile-nav__link">Talentos</a>
+        <a href="index.html#como-trabajamos" class="mobile-nav__link">Cómo trabajamos</a>
+        <a href="index.html#quienes-somos" class="mobile-nav__link">Quiénes somos</a>
+        <a href="index.html?tab=talento#contacto" class="mobile-nav__link">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO TALENTOS -->
+    <section class="subpage-hero" id="inicio">
+      <div class="subpage-hero__media" aria-hidden="true">
+        <img src="./Brand/img-02.jpeg" alt="" class="subpage-hero__img" data-parallax-img>
+        <div class="subpage-hero__tint"></div>
+        <div class="subpage-hero__pattern"></div>
+      </div>
+
+      <div class="container subpage-hero__content">
+        <div class="section-meta section-meta--light">
+          <span class="section-index">Talentos</span>
+          <span class="section-label">Para quien tiene trayectoria de conducción</span>
+        </div>
+
+        <h1 class="subpage-hero__title">
+          Hay desafíos que tu carrera ya no te propone. <span class="text-gold">Nosotros, sí.</span>
+        </h1>
+
+        <p class="subpage-hero__lead">
+          Convocamos a ejecutivos y directores con experiencia real de conducción para sentarse a mesas que necesitan su criterio. Otra industria, otra escala, otro momento del negocio.
+        </p>
+
+        <div class="subpage-hero__actions">
+          <a href="index.html?tab=talento#contacto" class="btn btn--gold">Sumá tu experiencia →</a>
+          <a href="#formatos" class="btn btn--outline-light">Ver formatos →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUÉ TE PROPONEMOS (4 desplegables) -->
+    <section class="propose-section section-light" id="que-te-proponemos">
+      <div class="section-bg-blanco" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <div class="section-meta">
+              <span class="section-index">01</span>
+              <span class="section-label">Qué te proponemos</span>
+            </div>
+            <h2 class="section-title">Ofrecemos desafíos que todavía no fueron superados.</h2>
+          </div>
+          <div>
+            <p class="lead-text">
+              La experiencia que no se pone a prueba se archiva. Y nosotros no estamos en el negocio de archivar.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards-grid cards-grid--4 reveal-up" style="--delay: 0.1s">
+          <article class="plus-card plus-card--light" data-plus-card tabindex="0" role="button" aria-expanded="false">
+            <div class="plus-card__head">
+              <span class="plus-card__num">01</span>
+              <span class="plus-card__icon" aria-hidden="true">+</span>
+            </div>
+            <h3 class="plus-card__title">Instancias de resolución que no transitaste</h3>
+            <div class="plus-card__body">
+              <div class="plus-card__body-inner">
+                <p>Cada mesa es un desafío distinto: otra industria, otra escala, otro momento del negocio. Cada instancia de resolución es un impulso para tu carrera.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="plus-card plus-card--light" data-plus-card tabindex="0" role="button" aria-expanded="false">
+            <div class="plus-card__head">
+              <span class="plus-card__num">02</span>
+              <span class="plus-card__icon" aria-hidden="true">+</span>
+            </div>
+            <h3 class="plus-card__title">Una board que ejecuta, no solo aconseja</h3>
+            <div class="plus-card__body">
+              <div class="plus-card__body-inner">
+                <p>Tu criterio no se queda en una recomendación. Se convierte en decisiones con responsable, fecha y seguimiento.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="plus-card plus-card--light" data-plus-card tabindex="0" role="button" aria-expanded="false">
+            <div class="plus-card__head">
+              <span class="plus-card__num">03</span>
+              <span class="plus-card__icon" aria-hidden="true">+</span>
+            </div>
+            <h3 class="plus-card__title">Un formato a tu medida</h3>
+            <div class="plus-card__body">
+              <div class="plus-card__body-inner">
+                <p>Dedicación fraccionada, por el tiempo que el desafío pide. Lo que se fracciona es la agenda, no el criterio.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="plus-card plus-card--light" data-plus-card tabindex="0" role="button" aria-expanded="false">
+            <div class="plus-card__head">
+              <span class="plus-card__num">04</span>
+              <span class="plus-card__icon" aria-hidden="true">+</span>
+            </div>
+            <h3 class="plus-card__title">Un equipo que sostiene el proceso</h3>
+            <div class="plus-card__body">
+              <div class="plus-card__body-inner">
+                <p>Método, cadencia semanal y tablero. Vos ponés la capacidad; nosotros sostenemos el seguimiento para que se convierta en resultado.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUÉ TE PEDIMOS (5 puntos) -->
+    <section class="ask-section section-dark" id="que-te-pedimos">
+      <div class="section-bg-azul" aria-hidden="true"></div>
+      <div class="container">
+        <div class="ask-layout">
+          <div class="ask-layout__left reveal-up">
+            <div class="section-meta section-meta--light">
+              <span class="section-index">02</span>
+              <span class="section-label">Qué te pedimos</span>
+            </div>
+            <h2 class="section-title section-title--light">
+              La confianza se construye. <span class="text-gold">La capacidad se trae.</span>
+            </h2>
+          </div>
+
+          <ol class="ask-list reveal-up" style="--delay: 0.12s">
+            <li class="ask-item">
+              <span class="ask-item__num">01</span>
+              <div>
+                <h3>Capacidad técnica real de ejecutar.</h3>
+                <p>Quien se sienta a la mesa tiene que poder llevar los objetivos adelante.</p>
+              </div>
+            </li>
+            <li class="ask-item">
+              <span class="ask-item__num">02</span>
+              <div>
+                <h3>Interés, no solo disponibilidad.</h3>
+                <p>El que viene a poner su sello se aburre en la tercera reunión; el que viene a resolver algo nuevo se involucra.</p>
+              </div>
+            </li>
+            <li class="ask-item">
+              <span class="ask-item__num">03</span>
+              <div>
+                <h3>Compromiso con la cadencia.</h3>
+                <p>Revisión semanal, responsables y fechas. Lo que hace que las cosas pasen es la reunión que se repite.</p>
+              </div>
+            </li>
+            <li class="ask-item">
+              <span class="ask-item__num">04</span>
+              <div>
+                <h3>Franqueza.</h3>
+                <p>Decimos lo que vemos. Un board que solo asiente no acompaña: decora.</p>
+              </div>
+            </li>
+            <li class="ask-item">
+              <span class="ask-item__num">05</span>
+              <div>
+                <h3>Discreción.</h3>
+                <p>Lo que se dice en esa mesa no sale de esa mesa.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOS FORMATOS EN LOS QUE PODÉS PARTICIPAR -->
+    <section class="formats-section section-light" id="formatos">
+      <div class="container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <div class="section-meta">
+              <span class="section-index">03</span>
+              <span class="section-label">Participación</span>
+            </div>
+            <h2 class="section-title">Los formatos en los que podés participar.</h2>
+          </div>
+          <div>
+            <p class="lead-text">
+              Las mismas cuatro líneas de BaaS, pensadas desde el lugar que elegís ocupar en la mesa.
+            </p>
+          </div>
+        </div>
+
+        <div class="formats-grid reveal-up" style="--delay: 0.1s">
+          <article class="format-card">
+            <span class="format-card__num">01</span>
+            <h3>Advisory Board</h3>
+            <p>Integrás el consejo asesor de una empresa y acompañás a quien dirige en sus decisiones importantes.</p>
+          </article>
+
+          <article class="format-card">
+            <span class="format-card__num">02</span>
+            <h3>Fractional Executives</h3>
+            <p>Asumís un rol C-level (CFO, COO, CMO, CHRO) con una dedicación a la medida del desafío, y ejecutás desde adentro.</p>
+          </article>
+
+          <article class="format-card">
+            <span class="format-card__num">03</span>
+            <h3>Independent Board Members</h3>
+            <p>Ocupás una silla en un directorio formal y sumás criterio independiente.</p>
+          </article>
+
+          <article class="format-card">
+            <span class="format-card__num">04</span>
+            <h3>Industry Expert Pools</h3>
+            <p>Sumás tu expertise de industria a desafíos puntuales, on demand.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO ES EL PROCESO (4 PASOS) + PUENTE -->
+    <section class="process-section section-dark" id="proceso">
+      <div class="section-bg-mosaico" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <div class="section-meta section-meta--light">
+              <span class="section-index">04</span>
+              <span class="section-label">Recorrido</span>
+            </div>
+            <h2 class="section-title section-title--light">Cómo es el proceso.</h2>
+          </div>
+          <div>
+            <p class="lead-text lead-text--light">
+              Conocernos más allá del CV para proponer mesas donde tu experiencia y el desafío realmente calcen.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards-grid cards-grid--4 reveal-up" style="--delay: 0.1s">
+          <article class="plus-card plus-card--dark" data-plus-card tabindex="0" role="button" aria-expanded="false">
+            <div class="plus-card__head">
+              <span class="plus-card__num">01</span>
+              <span class="plus-card__icon" aria-hidden="true">+</span>
+            </div>
+            <h3 class="plus-card__title">Nos contás tu trayectoria</h3>
+            <div class="plus-card__body">
+              <div class="plus-card__body-inner">
+                <p>Qué conduciste, en qué industrias, y qué desafíos te gustaría resolver.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="plus-card plus-card--dark" data-plus-card tabindex="0" role="button" aria-expanded="false">
+            <div class="plus-card__head">
+              <span class="plus-card__num">02</span>
+              <span class="plus-card__icon" aria-hidden="true">+</span>
+            </div>
+            <h3 class="plus-card__title">Conversamos</h3>
+            <div class="plus-card__body">
+              <div class="plus-card__body-inner">
+                <p>Para conocerte más allá del CV: cómo trabajás y qué te mueve.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="plus-card plus-card--dark" data-plus-card tabindex="0" role="button" aria-expanded="false">
+            <div class="plus-card__head">
+              <span class="plus-card__num">03</span>
+              <span class="plus-card__icon" aria-hidden="true">+</span>
+            </div>
+            <h3 class="plus-card__title">Te proponemos una mesa</h3>
+            <div class="plus-card__body">
+              <div class="plus-card__body-inner">
+                <p>Cuando aparece un desafío que calza con tu capacidad, te lo presentamos.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="plus-card plus-card--dark" data-plus-card tabindex="0" role="button" aria-expanded="false">
+            <div class="plus-card__head">
+              <span class="plus-card__num">04</span>
+              <span class="plus-card__icon" aria-hidden="true">+</span>
+            </div>
+            <h3 class="plus-card__title">Te sentás a la mesa</h3>
+            <div class="plus-card__body">
+              <div class="plus-card__body-inner">
+                <p>Con el método, la cadencia y el tablero de BaaS acompañando el proceso.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="bridge-bar bridge-bar--dark reveal-up">
+          <p class="bridge-bar__question">¿Qué desafío te gustaría resolver que todavía no transitaste?</p>
+          <a href="index.html?tab=talento#contacto" class="btn btn--gold">Sumá tu experiencia →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs DE TALENTO -->
+    <section class="faq section-light faq--tinted" id="preguntas-talento">
+      <div class="container">
+        <div class="faq__header reveal-up">
+          <div>
+            <div class="section-meta">
+              <span class="section-index">05</span>
+              <span class="section-label">Preguntas frecuentes · Talento</span>
+            </div>
+            <h2 class="section-title">Respuestas claras antes de postularte.</h2>
+          </div>
+        </div>
+
+        <div class="accordion-stack reveal-up" style="--delay: 0.1s">
+          <div class="accordion-item accordion-item--light" data-accordion>
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-title">¿Qué perfiles buscan?</span>
+              <span class="accordion-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <p>Ejecutivos y directores con experiencia real de conducción —gerencia general, finanzas, operaciones, marketing, personas, legales, tecnología— que ya no quieren un rol full-time y tienen un capital intelectual enorme para poner en juego.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item accordion-item--light" data-accordion>
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-title">¿Cuánto tiempo requiere?</span>
+              <span class="accordion-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <p>Depende del formato y del desafío. Puede ser un consejo asesor con reuniones periódicas o un rol ejecutivo de algunos días por semana. Dedicación fraccionada no es dedicación reducida: lo que se fracciona es la agenda, no el compromiso.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item accordion-item--light" data-accordion>
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span class="accordion-title">¿Cómo eligen a quién sentar en cada board?</span>
+              <span class="accordion-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <p>Por el calce entre el desafío de la empresa y tu capacidad técnica de ejecutar. Y por algo que ningún CV muestra: la química con quien dirige.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img
+          src="./Brand/LOGOS_logo-horizontal-principal-claro.svg"
+          alt="BaaS | Board as a Service"
+          class="brand-logo brand-logo--footer"
+        >
+        <p class="footer__signature"><strong>BaaS</strong> | Board as a Service, — Que lo decidido, ocurra.</p>
+      </div>
+
+      <div class="footer__nav-col">
+        <div class="footer__links">
+          <a href="index.html#que-hacemos">Qué hacemos</a>
+          <a href="empresas.html">Empresas</a>
+          <a href="talentos.html">Talento</a>
+          <a href="index.html#como-trabajamos">Cómo trabajamos</a>
+          <a href="index.html#quienes-somos">Quiénes somos</a>
+          <a href="index.html?tab=talento#contacto">Contacto</a>
+        </div>
+        <div class="footer__channels">
+          <a href="mailto:hola@baasboard.com">Email</a>
+          <span aria-hidden="true">·</span>
+          <a href="index.html?tab=talento#contacto">WhatsApp</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="currentYear"></span> BaaS | Board as a Service. Todos los derechos reservados.</p>
+      <div class="footer__legal">
+        <a href="#footer">Política de privacidad</a>
+        <span aria-hidden="true">·</span>
+        <a href="#footer">Términos de uso</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
