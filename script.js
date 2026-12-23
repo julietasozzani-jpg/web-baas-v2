@@ -11,14 +11,78 @@ document.addEventListener('DOMContentLoaded', () => {
     yearEl.textContent = new Date().getFullYear();
   }
 
-  // Ensure both MP4 videos autoplay cleanly (localhost & direct index.html)
-  const heroVideo = document.getElementById('heroVideo');
+  // Hero dual-video crossfade loop (Video-CaroGarces -> video-eugeTibeso -> loop)
+  const heroVideos = Array.from(document.querySelectorAll('[data-hero-video]'));
   const manifestoVideo = document.getElementById('manifestoVideo');
-  [heroVideo, manifestoVideo].forEach((vid) => {
-    if (!vid) return;
-    vid.muted = true;
-    vid.play().catch(() => {});
-  });
+
+  if (manifestoVideo) {
+    manifestoVideo.muted = true;
+    manifestoVideo.play().catch(() => {});
+  }
+
+  if (heroVideos.length >= 2) {
+    const CROSSFADE_SECONDS = 0.7;
+    let activeVideoIdx = 0;
+    let isCrossfading = false;
+
+    heroVideos.forEach((vid, idx) => {
+      vid.muted = true;
+      vid.playsInline = true;
+      vid.loop = false;
+      if (idx === 0) {
+        vid.classList.add('is-active');
+        vid.play().catch(() => {});
+      } else {
+        vid.classList.remove('is-active');
+        vid.pause();
+        vid.currentTime = 0;
+      }
+    });
+
+    const transitionHeroVideo = (fromIdx) => {
+      if (isCrossfading || fromIdx !== activeVideoIdx) return;
+      isCrossfading = true;
+
+      const currentVid = heroVideos[fromIdx];
+      const nextIdx = (fromIdx + 1) % heroVideos.length;
+      const nextVid = heroVideos[nextIdx];
+
+      activeVideoIdx = nextIdx;
+      nextVid.currentTime = 0;
+      nextVid.play().catch(() => {});
+
+      nextVid.classList.add('is-active');
+      currentVid.classList.remove('is-active');
+
+      window.setTimeout(() => {
+        currentVid.pause();
+        currentVid.currentTime = 0;
+        isCrossfading = false;
+      }, CROSSFADE_SECONDS * 1000 + 50);
+    };
+
+    heroVideos.forEach((vid, idx) => {
+      vid.addEventListener('timeupdate', () => {
+        if (
+          idx === activeVideoIdx &&
+          !isCrossfading &&
+          Number.isFinite(vid.duration) &&
+          vid.duration > CROSSFADE_SECONDS + 0.5 &&
+          vid.duration - vid.currentTime <= CROSSFADE_SECONDS
+        ) {
+          transitionHeroVideo(idx);
+        }
+      });
+
+      vid.addEventListener('ended', () => {
+        transitionHeroVideo(idx);
+      });
+    });
+  } else if (heroVideos.length === 1) {
+    heroVideos[0].muted = true;
+    heroVideos[0].loop = true;
+    heroVideos[0].play().catch(() => {});
+  }
 
   // ------------------------------------------------------------------------
   // 1. 01 · Hero Slow Slider (6 slides, 7.5s per slide)
@@ -147,8 +211,9 @@ document.addEventListener('DOMContentLoaded', () => {
     if (prefersReducedMotion) return;
     const vh = window.innerHeight;
 
-    if (heroVideo && window.scrollY < vh * 1.3) {
-      heroVideo.style.setProperty('--parallax-y', `${Math.round(window.scrollY * 0.12)}px`);
+    if (heroVideos.length && window.scrollY < vh * 1.3) {
+      const shift = `${Math.round(window.scrollY * 0.12)}px`;
+      heroVideos.forEach((vid) => vid.style.setProperty('--parallax-y', shift));
     }
 
     parallaxImages.forEach((img) => {
