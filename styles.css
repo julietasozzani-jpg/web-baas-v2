@@ -1414,7 +1414,6 @@ textarea {
 
 .line-card {
   position: relative;
-  height: 330px;
   min-height: 330px;
   display: grid;
   border-radius: 3px;
@@ -1488,12 +1487,12 @@ textarea {
 }
 
 .line-card__face--detail .line-card__num {
-  font-size: 0.9375rem;
-  font-weight: 500;
+  font-size: clamp(1.55rem, 2.4vw, 2.1rem);
+  font-weight: 400;
   line-height: 1.2;
-  letter-spacing: 0.08em;
+  letter-spacing: normal;
   color: var(--blue-deep);
-  opacity: 0.85;
+  opacity: 1;
 }
 
 .line-card__plus {
