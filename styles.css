@@ -36,6 +36,8 @@
   --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-slow: cubic-bezier(0.16, 1, 0.3, 1);
   --header-height: 112px;
+  /* Cuerpo mínimo: el de los títulos desplegables (.accordion-title) */
+  --font-min: clamp(1.1rem, 1.5vw, 1.32rem);
   --slide-duration: 7500ms;
 }
 
@@ -204,7 +206,7 @@ textarea {
 }
 
 .nav-link {
-  font-size: 0.9375rem;
+  font-size: max(var(--font-min), 0.9375rem);
   font-weight: 400;
   letter-spacing: 0.015em;
   color: var(--neutral-cream);
@@ -261,7 +263,7 @@ textarea {
   justify-content: center;
   gap: 0.45rem;
   padding: 0.62rem 1.3rem;
-  font-size: 0.9375rem;
+  font-size: max(var(--font-min), 0.9375rem);
   font-weight: 500;
   color: var(--blue-night);
   background-color: var(--gold-base);
@@ -324,7 +326,7 @@ textarea {
 }
 
 .mobile-nav__link {
-  font-size: 1.2rem;
+  font-size: max(var(--font-min), 1.2rem);
   font-weight: 300;
   color: var(--neutral-cream);
   padding-block: 0.45rem;
@@ -340,7 +342,7 @@ textarea {
   justify-content: center;
   gap: 0.6rem;
   padding: 0.92rem 1.75rem;
-  font-size: 1rem;
+  font-size: max(var(--font-min), 1rem);
   font-weight: 500;
   letter-spacing: 0.015em;
   border-radius: 2px;
@@ -387,7 +389,7 @@ textarea {
   justify-content: center;
   gap: 0.6rem;
   padding: 0.85rem 1.55rem;
-  font-size: 0.975rem;
+  font-size: max(var(--font-min), 0.975rem);
   font-weight: 500;
   border-radius: 999px;
   border: 1px solid transparent;
@@ -506,7 +508,7 @@ textarea {
 }
 
 .section-index {
-  font-size: clamp(0.95rem, 1.15vw, 1.0625rem);
+  font-size: max(var(--font-min), clamp(0.95rem, 1.15vw, 1.0625rem));
   font-weight: 500;
   color: var(--gold-deep);
   letter-spacing: 0.08em;
@@ -517,7 +519,7 @@ textarea {
 }
 
 .section-label {
-  font-size: clamp(0.95rem, 1.15vw, 1.0625rem);
+  font-size: max(var(--font-min), clamp(0.95rem, 1.15vw, 1.0625rem));
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -529,7 +531,7 @@ textarea {
 }
 
 .section-title {
-  font-size: clamp(2rem, 4.1vw, 3.55rem);
+  font-size: max(var(--font-min), clamp(2rem, 4.1vw, 3.55rem));
   font-weight: 300;
   line-height: 1.08;
   letter-spacing: -0.025em;
@@ -542,7 +544,7 @@ textarea {
 }
 
 .lead-text {
-  font-size: clamp(1.1875rem, 1.65vw, 1.4rem);
+  font-size: max(var(--font-min), clamp(1.1875rem, 1.65vw, 1.4rem));
   font-weight: 400;
   line-height: 1.52;
   color: var(--blue-night);
@@ -554,7 +556,7 @@ textarea {
 }
 
 .body-text {
-  font-size: 1.0625rem;
+  font-size: max(var(--font-min), 1.0625rem);
   line-height: 1.68;
   color: var(--gray-base);
   margin-bottom: 1rem;
@@ -565,14 +567,14 @@ textarea {
 }
 
 .body-emphasis {
-  font-size: 1.1875rem;
+  font-size: max(var(--font-min), 1.1875rem);
   font-weight: 500;
   color: var(--blue-night);
   margin-top: 0.5rem;
 }
 
 .highlight-sentence {
-  font-size: 1.2rem;
+  font-size: max(var(--font-min), 1.2rem);
   font-weight: 400;
   color: var(--gold-light);
   margin-top: 1.35rem;
@@ -626,7 +628,7 @@ textarea {
 }
 
 .bridge-bar__question {
-  font-size: clamp(1.25rem, 2.2vw, 1.85rem);
+  font-size: max(var(--font-min), clamp(1.25rem, 2.2vw, 1.85rem));
   font-weight: 300;
   color: var(--pure-white);
   max-width: 34ch;
@@ -708,7 +710,7 @@ textarea {
 }
 
 .hero__eyebrow {
-  font-size: 1.0625rem;
+  font-size: max(var(--font-min), 1.0625rem);
   font-weight: 400;
   letter-spacing: 0.03em;
   color: var(--gold-base);
@@ -726,7 +728,7 @@ textarea {
 }
 
 .hero__slide-counter {
-  font-size: 0.9375rem;
+  font-size: max(var(--font-min), 0.9375rem);
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.1em;
   color: var(--gold-light);
@@ -740,7 +742,7 @@ textarea {
   border: 1px solid rgba(199, 190, 147, 0.45);
   background-color: rgba(33, 50, 80, 0.45);
   color: var(--pure-white);
-  font-size: 1rem;
+  font-size: max(var(--font-min), 1rem);
   cursor: pointer;
   display: inline-flex;
   align-items: center;
@@ -784,7 +786,7 @@ textarea {
 }
 
 .hero-slide__subtitle {
-  font-size: clamp(0.95rem, 1.3vw, 1.15rem);
+  font-size: max(var(--font-min), clamp(0.95rem, 1.3vw, 1.15rem));
   font-weight: 400;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -793,7 +795,7 @@ textarea {
 }
 
 .hero-slide__title {
-  font-size: clamp(2.45rem, 5.8vw, 5.2rem);
+  font-size: max(var(--font-min), clamp(2.45rem, 5.8vw, 5.2rem));
   font-weight: 300;
   line-height: 1.04;
   letter-spacing: -0.025em;
@@ -802,12 +804,12 @@ textarea {
 }
 
 .hero-slide__title--main {
-  font-size: clamp(3.3rem, 8vw, 7.2rem);
+  font-size: max(var(--font-min), clamp(3.3rem, 8vw, 7.2rem));
   margin-bottom: 1.15rem;
 }
 
 .hero-slide__lead {
-  font-size: clamp(1.65rem, 3.1vw, 2.7rem);
+  font-size: max(var(--font-min), clamp(1.65rem, 3.1vw, 2.7rem));
   font-weight: 300;
   line-height: 1.28;
   letter-spacing: -0.015em;
@@ -891,7 +893,7 @@ textarea {
 }
 
 .metric-card__value {
-  font-size: clamp(2.75rem, 4.5vw, 4rem);
+  font-size: max(var(--font-min), clamp(2.75rem, 4.5vw, 4rem));
   font-weight: 300;
   line-height: 1;
   color: var(--blue-night);
@@ -900,7 +902,7 @@ textarea {
 }
 
 .metric-card__label {
-  font-size: 1.02rem;
+  font-size: max(var(--font-min), 1.02rem);
   line-height: 1.5;
   color: var(--gray-base);
 }
@@ -955,7 +957,7 @@ textarea {
 }
 
 .accordion-title {
-  font-size: clamp(1.1rem, 1.5vw, 1.32rem);
+  font-size: max(var(--font-min), clamp(1.1rem, 1.5vw, 1.32rem));
   font-weight: 400;
   line-height: 1.3;
   color: var(--pure-white);
@@ -983,7 +985,7 @@ textarea {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.25rem;
+  font-size: max(var(--font-min), 1.25rem);
   font-weight: 300;
   line-height: 1;
   flex-shrink: 0;
@@ -1017,7 +1019,7 @@ textarea {
 }
 
 .accordion-panel__inner p {
-  font-size: 1.05rem;
+  font-size: max(var(--font-min), 1.05rem);
   line-height: 1.68;
   color: var(--neutral-sand);
   padding-bottom: 1.35rem;
@@ -1088,7 +1090,7 @@ textarea {
 }
 
 .plus-card__num {
-  font-size: clamp(2.85rem, 4.2vw, 4rem);
+  font-size: max(var(--font-min), clamp(2.85rem, 4.2vw, 4rem));
   font-weight: 300;
   line-height: 0.9;
   letter-spacing: -0.03em;
@@ -1111,7 +1113,7 @@ textarea {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.25rem;
+  font-size: max(var(--font-min), 1.25rem);
   font-weight: 300;
   color: var(--blue-night);
   transition: transform 0.35s var(--ease-editorial), border-color 0.35s, color 0.35s;
@@ -1125,7 +1127,7 @@ textarea {
 }
 
 .plus-card__title {
-  font-size: 1.4rem;
+  font-size: max(var(--font-min), 1.4rem);
   font-weight: 400;
   line-height: 1.22;
   color: var(--blue-night);
@@ -1156,7 +1158,7 @@ textarea {
 }
 
 .plus-card__body-inner p {
-  font-size: 1.02rem;
+  font-size: max(var(--font-min), 1.02rem);
   line-height: 1.65;
   color: var(--neutral-sand);
   padding-top: 0.75rem;
@@ -1173,7 +1175,7 @@ textarea {
 }
 
 .closing-statement p {
-  font-size: clamp(1.35rem, 2.5vw, 2.15rem);
+  font-size: max(var(--font-min), clamp(1.35rem, 2.5vw, 2.15rem));
   font-weight: 300;
   letter-spacing: -0.015em;
 }
@@ -1204,11 +1206,11 @@ textarea {
   padding: 1.2rem 1.5rem;
   text-align: left;
   border-bottom: 1px solid rgba(199, 190, 147, 0.16);
-  font-size: 1.03125rem;
+  font-size: max(var(--font-min), 1.03125rem);
 }
 
 .compare-table thead th {
-  font-size: 0.9375rem;
+  font-size: max(var(--font-min), 0.9375rem);
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -1254,7 +1256,7 @@ textarea {
 }
 
 .dual-section__headline {
-  font-size: clamp(2rem, 4vw, 3.45rem);
+  font-size: max(var(--font-min), clamp(2rem, 4vw, 3.45rem));
   font-weight: 300;
   line-height: 1.1;
   letter-spacing: -0.025em;
@@ -1264,7 +1266,7 @@ textarea {
 }
 
 .dual-section__subcopy {
-  font-size: 1.125rem;
+  font-size: max(var(--font-min), 1.125rem);
   line-height: 1.65;
   color: var(--gray-base);
 }
@@ -1352,7 +1354,7 @@ textarea {
   display: inline-flex;
   align-items: center;
   padding: 0.52rem 1.25rem;
-  font-size: clamp(0.95rem, 1.2vw, 1.1rem);
+  font-size: max(var(--font-min), clamp(0.95rem, 1.2vw, 1.1rem));
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1380,13 +1382,13 @@ textarea {
 
 .dual-card .btn-pill {
   padding: clamp(0.78rem, 1.05vw, 0.96rem) clamp(1.15rem, 1.65vw, 1.65rem);
-  font-size: clamp(0.95rem, 1.15vw, 1.125rem);
+  font-size: max(var(--font-min), clamp(0.95rem, 1.15vw, 1.125rem));
   line-height: 1.2;
   max-width: 100%;
 }
 
 .dual-card__title {
-  font-size: clamp(1.85rem, 2.7vw, 2.45rem);
+  font-size: max(var(--font-min), clamp(1.85rem, 2.7vw, 2.45rem));
   font-weight: 400;
   line-height: 1.1;
   color: var(--pure-white);
@@ -1394,7 +1396,7 @@ textarea {
 }
 
 .dual-card__desc {
-  font-size: 1.03125rem;
+  font-size: max(var(--font-min), 1.03125rem);
   line-height: 1.55;
   color: var(--neutral-cream);
   margin-bottom: 1.65rem;
@@ -1473,7 +1475,7 @@ textarea {
 }
 
 .line-card__num {
-  font-size: clamp(2.75rem, 4vw, 3.75rem);
+  font-size: max(var(--font-min), clamp(2.75rem, 4vw, 3.75rem));
   font-weight: 300;
   line-height: 0.9;
   letter-spacing: -0.03em;
@@ -1487,7 +1489,7 @@ textarea {
 }
 
 .line-card__face--detail .line-card__num {
-  font-size: clamp(1.55rem, 2.4vw, 2.1rem);
+  font-size: max(var(--font-min), clamp(1.55rem, 2.4vw, 2.1rem));
   font-weight: 400;
   line-height: 1.2;
   letter-spacing: normal;
@@ -1503,7 +1505,7 @@ textarea {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.25rem;
+  font-size: max(var(--font-min), 1.25rem);
   color: var(--gold-base);
   transition: transform 0.35s var(--ease-editorial);
 }
@@ -1515,26 +1517,26 @@ textarea {
 }
 
 .line-card__title {
-  font-size: clamp(1.55rem, 2.4vw, 2.1rem);
+  font-size: max(var(--font-min), clamp(1.55rem, 2.4vw, 2.1rem));
   font-weight: 400;
   color: var(--pure-white);
   margin-bottom: 0.65rem;
 }
 
 .line-card__sub {
-  font-size: 1.0625rem;
+  font-size: max(var(--font-min), 1.0625rem);
   color: var(--neutral-sand);
 }
 
 .line-card__cue {
   margin-top: auto;
-  font-size: 0.9375rem;
+  font-size: max(var(--font-min), 0.9375rem);
   font-weight: 500;
   color: var(--gold-base);
 }
 
 .line-card__desc {
-  font-size: 1.03125rem;
+  font-size: max(var(--font-min), 1.03125rem);
   line-height: 1.65;
   color: var(--blue-night);
 }
@@ -1550,14 +1552,14 @@ textarea {
 }
 
 .always-included__head h3 {
-  font-size: 1.6rem;
+  font-size: max(var(--font-min), 1.6rem);
   font-weight: 500;
   color: var(--blue-night);
   margin-bottom: 0.75rem;
 }
 
 .always-included__head p {
-  font-size: 1.05rem;
+  font-size: max(var(--font-min), 1.05rem);
   color: var(--blue-deep);
 }
 
@@ -1571,7 +1573,7 @@ textarea {
 .always-included__list li {
   position: relative;
   padding-left: 1.3rem;
-  font-size: 1.02rem;
+  font-size: max(var(--font-min), 1.02rem);
   color: var(--blue-night);
 }
 
@@ -1687,7 +1689,7 @@ textarea {
 
 .tablero-consiste__label {
   display: inline-block;
-  font-size: 0.9375rem;
+  font-size: max(var(--font-min), 0.9375rem);
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1696,7 +1698,7 @@ textarea {
 }
 
 .tablero-consiste p {
-  font-size: 1.02rem;
+  font-size: max(var(--font-min), 1.02rem);
   line-height: 1.65;
   color: var(--neutral-sand);
   margin-bottom: 0.85rem;
@@ -1717,7 +1719,7 @@ textarea {
   border: 1px solid rgba(199, 190, 147, 0.35);
   border-radius: 999px;
   margin-bottom: 1.25rem;
-  font-size: 1rem;
+  font-size: max(var(--font-min), 1rem);
   font-weight: 500;
   letter-spacing: 0.05em;
   color: var(--pure-white);
@@ -1746,20 +1748,20 @@ textarea {
 }
 
 .tablero-element__kicker {
-  font-size: 0.875rem;
+  font-size: max(var(--font-min), 0.875rem);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--gold-base);
 }
 
 .tablero-element h3 {
-  font-size: 1.35rem;
+  font-size: max(var(--font-min), 1.35rem);
   font-weight: 400;
   color: var(--pure-white);
 }
 
 .tablero-element p {
-  font-size: 0.98rem;
+  font-size: max(var(--font-min), 0.98rem);
   line-height: 1.58;
   color: var(--neutral-sand);
 }
@@ -1789,14 +1791,14 @@ textarea {
 }
 
 .conditions-block__head h3 {
-  font-size: clamp(1.65rem, 2.8vw, 2.35rem);
+  font-size: max(var(--font-min), clamp(1.65rem, 2.8vw, 2.35rem));
   font-weight: 400;
   color: var(--blue-night);
   margin-bottom: 0.75rem;
 }
 
 .conditions-block__head p {
-  font-size: 1.0625rem;
+  font-size: max(var(--font-min), 1.0625rem);
   color: var(--gray-base);
 }
 
@@ -1863,7 +1865,7 @@ textarea {
 }
 
 .team-card__role {
-  font-size: 0.9375rem;
+  font-size: max(var(--font-min), 0.9375rem);
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1872,14 +1874,14 @@ textarea {
 }
 
 .team-card__name {
-  font-size: clamp(1.65rem, 2.4vw, 2.15rem);
+  font-size: max(var(--font-min), clamp(1.65rem, 2.4vw, 2.15rem));
   font-weight: 400;
   color: var(--blue-night);
   margin-bottom: 0.9rem;
 }
 
 .team-card__quote {
-  font-size: 1.0625rem;
+  font-size: max(var(--font-min), 1.0625rem);
   line-height: 1.6;
   color: var(--gray-base);
   min-height: 4.8em;
@@ -1892,7 +1894,7 @@ textarea {
 }
 
 .bio-edu {
-  font-size: 0.9375rem !important;
+  font-size: max(var(--font-min), 0.9375rem) !important;
   color: var(--neutral-mist) !important;
 }
 
@@ -1927,7 +1929,7 @@ textarea {
 
 .segmented-tab {
   padding: 0.65rem 1.5rem;
-  font-size: 0.975rem;
+  font-size: max(var(--font-min), 0.975rem);
   font-weight: 400;
   background: transparent;
   border: none;
@@ -1954,7 +1956,7 @@ textarea {
 }
 
 .contact__headline {
-  font-size: clamp(2.35rem, 4.5vw, 3.85rem);
+  font-size: max(var(--font-min), clamp(2.35rem, 4.5vw, 3.85rem));
   font-weight: 300;
   line-height: 1.06;
   color: var(--pure-white);
@@ -1963,7 +1965,7 @@ textarea {
 }
 
 .contact__copy {
-  font-size: 1.125rem;
+  font-size: max(var(--font-min), 1.125rem);
   line-height: 1.65;
   color: var(--neutral-sand);
   margin-bottom: 1.5rem;
@@ -1993,14 +1995,14 @@ textarea {
 }
 
 .contact-channel__label {
-  font-size: 0.875rem;
+  font-size: max(var(--font-min), 0.875rem);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--gold-base);
 }
 
 .contact-channel__value {
-  font-size: 1.0625rem;
+  font-size: max(var(--font-min), 1.0625rem);
   color: var(--pure-white);
 }
 
@@ -2023,7 +2025,7 @@ textarea {
 
 .contact__tab {
   padding: 0.8rem 1rem;
-  font-size: 0.975rem;
+  font-size: max(var(--font-min), 0.975rem);
   font-weight: 400;
   background: transparent;
   color: var(--neutral-sand);
@@ -2069,7 +2071,7 @@ textarea {
 }
 
 .form-label {
-  font-size: 0.9375rem;
+  font-size: max(var(--font-min), 0.9375rem);
   font-weight: 400;
   color: var(--gold-light);
 }
@@ -2077,7 +2079,7 @@ textarea {
 .form-input {
   width: 100%;
   padding: 0.8rem 0.95rem;
-  font-size: 1rem;
+  font-size: max(var(--font-min), 1rem);
   font-weight: 300;
   background-color: rgba(33, 50, 80, 0.75);
   border: 1px solid rgba(199, 190, 147, 0.28);
@@ -2115,7 +2117,7 @@ textarea {
 
 .form-file {
   padding: 0.62rem 0.8rem;
-  font-size: 0.9375rem;
+  font-size: max(var(--font-min), 0.9375rem);
 }
 
 .form-textarea {
@@ -2137,7 +2139,7 @@ textarea {
   background-color: rgba(33, 50, 80, 0.58);
   border: 1px solid rgba(199, 190, 147, 0.22);
   border-radius: 2px;
-  font-size: 0.9375rem;
+  font-size: max(var(--font-min), 0.9375rem);
   line-height: 1.35;
   color: var(--neutral-cream);
   cursor: pointer;
@@ -2155,7 +2157,7 @@ textarea {
 }
 
 .form-legal {
-  font-size: 0.875rem;
+  font-size: max(var(--font-min), 0.875rem);
   color: var(--neutral-ash);
   line-height: 1.5;
 }
@@ -2166,7 +2168,7 @@ textarea {
 }
 
 .form-feedback {
-  font-size: 1rem;
+  font-size: max(var(--font-min), 1rem);
   line-height: 1.5;
   color: var(--gold-light);
   min-height: 1.4em;
@@ -2204,7 +2206,7 @@ textarea {
 }
 
 .footer__signature {
-  font-size: 1rem;
+  font-size: max(var(--font-min), 1rem);
   color: var(--gold-base);
 }
 
@@ -2232,7 +2234,7 @@ textarea {
 .footer__links a,
 .footer__channels a,
 .footer__legal a {
-  font-size: 0.9375rem;
+  font-size: max(var(--font-min), 0.9375rem);
   color: var(--neutral-sand);
   transition: color 0.25s;
 }
@@ -2255,7 +2257,7 @@ textarea {
   justify-content: space-between;
   gap: 1rem;
   flex-wrap: wrap;
-  font-size: 0.875rem;
+  font-size: max(var(--font-min), 0.875rem);
   color: var(--blue-muted);
 }
 
@@ -2376,7 +2378,7 @@ textarea {
 
   .nav-cta {
     padding: 0.52rem 1rem;
-    font-size: 0.875rem;
+    font-size: max(var(--font-min), 0.875rem);
   }
 }
 
@@ -2442,7 +2444,7 @@ textarea {
 }
 
 .subpage-hero__title {
-  font-size: clamp(2.65rem, 6.2vw, 5.4rem);
+  font-size: max(var(--font-min), clamp(2.65rem, 6.2vw, 5.4rem));
   font-weight: 300;
   line-height: 1.04;
   letter-spacing: -0.03em;
@@ -2452,7 +2454,7 @@ textarea {
 }
 
 .subpage-hero__lead {
-  font-size: clamp(1.1875rem, 1.65vw, 1.4rem);
+  font-size: max(var(--font-min), clamp(1.1875rem, 1.65vw, 1.4rem));
   font-weight: 300;
   line-height: 1.58;
   color: var(--neutral-cream);
@@ -2494,7 +2496,7 @@ textarea {
 
 .de-a-row--head .de-a-col {
   padding-block: 1rem;
-  font-size: 0.9375rem;
+  font-size: max(var(--font-min), 0.9375rem);
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -2516,7 +2518,7 @@ textarea {
 }
 
 .de-a-col p {
-  font-size: 1.125rem;
+  font-size: max(var(--font-min), 1.125rem);
   line-height: 1.5;
 }
 
@@ -2526,7 +2528,7 @@ textarea {
 
 .de-a-mobile-label {
   display: none;
-  font-size: 0.875rem;
+  font-size: max(var(--font-min), 0.875rem);
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -2567,7 +2569,7 @@ textarea {
 }
 
 .segment-card__tag {
-  font-size: 0.875rem;
+  font-size: max(var(--font-min), 0.875rem);
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -2575,7 +2577,7 @@ textarea {
 }
 
 .segment-card__num {
-  font-size: clamp(2.25rem, 3.2vw, 3rem);
+  font-size: max(var(--font-min), clamp(2.25rem, 3.2vw, 3rem));
   font-weight: 300;
   line-height: 0.9;
   letter-spacing: -0.03em;
@@ -2584,7 +2586,7 @@ textarea {
 }
 
 .segment-card__title {
-  font-size: clamp(1.45rem, 2.2vw, 1.85rem);
+  font-size: max(var(--font-min), clamp(1.45rem, 2.2vw, 1.85rem));
   font-weight: 400;
   line-height: 1.18;
   color: var(--pure-white);
@@ -2592,7 +2594,7 @@ textarea {
 
 .segment-card__block span {
   display: block;
-  font-size: 0.875rem;
+  font-size: max(var(--font-min), 0.875rem);
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -2601,7 +2603,7 @@ textarea {
 }
 
 .segment-card__block p {
-  font-size: 1.02rem;
+  font-size: max(var(--font-min), 1.02rem);
   line-height: 1.62;
   color: var(--neutral-sand);
 }
@@ -2616,7 +2618,7 @@ textarea {
 }
 
 .segment-card__footer > span {
-  font-size: 0.875rem;
+  font-size: max(var(--font-min), 0.875rem);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--gold-warm);
@@ -2626,7 +2628,7 @@ textarea {
   display: flex;
   flex-wrap: wrap;
   gap: 0.55rem;
-  font-size: 0.975rem;
+  font-size: max(var(--font-min), 0.975rem);
   font-weight: 500;
   color: var(--gold-light);
 }
@@ -2649,7 +2651,7 @@ textarea {
 }
 
 .bridge-box__question {
-  font-size: clamp(1.3rem, 2.3vw, 1.95rem);
+  font-size: max(var(--font-min), clamp(1.3rem, 2.3vw, 1.95rem));
   font-weight: 300;
   color: var(--pure-white);
 }
@@ -2708,7 +2710,7 @@ textarea {
 }
 
 .ask-item__num {
-  font-size: clamp(2.25rem, 3.2vw, 3rem);
+  font-size: max(var(--font-min), clamp(2.25rem, 3.2vw, 3rem));
   font-weight: 300;
   line-height: 0.95;
   letter-spacing: -0.03em;
@@ -2717,14 +2719,14 @@ textarea {
 }
 
 .ask-item h3 {
-  font-size: 1.25rem;
+  font-size: max(var(--font-min), 1.25rem);
   font-weight: 400;
   color: var(--pure-white);
   margin-bottom: 0.35rem;
 }
 
 .ask-item p {
-  font-size: 1.03125rem;
+  font-size: max(var(--font-min), 1.03125rem);
   line-height: 1.62;
   color: var(--neutral-sand);
 }
@@ -2754,7 +2756,7 @@ textarea {
 }
 
 .format-card__num {
-  font-size: clamp(2.6rem, 3.8vw, 3.5rem);
+  font-size: max(var(--font-min), clamp(2.6rem, 3.8vw, 3.5rem));
   font-weight: 300;
   line-height: 0.9;
   letter-spacing: -0.03em;
@@ -2763,13 +2765,13 @@ textarea {
 }
 
 .format-card h3 {
-  font-size: 1.55rem;
+  font-size: max(var(--font-min), 1.55rem);
   font-weight: 400;
   color: var(--blue-night);
 }
 
 .format-card p {
-  font-size: 1.05rem;
+  font-size: max(var(--font-min), 1.05rem);
   line-height: 1.62;
   color: var(--gray-base);
 }
@@ -2802,4 +2804,52 @@ textarea {
   .de-a-col--a .de-a-mobile-label {
     color: var(--gold-base);
   }
+}
+
+/* Ningún texto por debajo del cuerpo mínimo */
+body,
+button,
+input,
+select,
+textarea,
+small,
+sup,
+sub {
+  font-size: max(var(--font-min), 1em);
+}
+
+/* Con el cuerpo mínimo, el menú pasa a un segundo renglón cuando no entra */
+@media (min-width: 1121px) and (max-width: 1599px) {
+  :root {
+    --header-height: 168px;
+  }
+
+  .header-inner {
+    min-height: 112px;
+    flex-wrap: wrap;
+    row-gap: 0;
+  }
+
+  .site-nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    padding-bottom: 0.9rem;
+  }
+}
+
+/* En celular el botón no entra junto al logo y el menú (Contacto está en el menú) */
+@media (max-width: 560px) {
+  .header-actions .nav-cta {
+    display: none;
+  }
+}
+
+/* El carrusel no puede ser más ancho que la pantalla */
+.hero-slider {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.hero__slide-counter {
+  white-space: nowrap;
 }
