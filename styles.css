@@ -2858,3 +2858,10 @@ sub {
 #lo-que-acordamos .accordion-title {
   font-size: calc(var(--font-min) * 1.25);
 }
+
+/* Preguntas frecuentes: títulos de los ítems dos cuerpos más grandes, en las tres páginas */
+#preguntas .accordion-title,
+#preguntas-empresas .accordion-title,
+#preguntas-talento .accordion-title {
+  font-size: calc(var(--font-min) * 1.25);
+}
