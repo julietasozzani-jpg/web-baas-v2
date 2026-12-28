@@ -2865,3 +2865,8 @@ sub {
 #preguntas-talento .accordion-title {
   font-size: calc(var(--font-min) * 1.25);
 }
+
+/* La promesa: títulos de los ítems dos cuerpos más grandes */
+#compromiso .accordion-title {
+  font-size: calc(var(--font-min) * 1.25);
+}
