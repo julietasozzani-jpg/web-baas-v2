@@ -2870,3 +2870,8 @@ sub {
 #compromiso .accordion-title {
   font-size: calc(var(--font-min) * 1.25);
 }
+
+/* Modelo fraccionado: títulos de los dos ítems un 30 % más grandes */
+#modelo-fraccionado .accordion-title {
+  font-size: calc(var(--font-min) * 1.3);
+}
