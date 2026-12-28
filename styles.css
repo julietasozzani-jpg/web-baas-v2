@@ -2853,3 +2853,8 @@ sub {
 .hero__slide-counter {
   white-space: nowrap;
 }
+
+/* Lo que acordamos: títulos de los ítems dos cuerpos más grandes */
+#lo-que-acordamos .accordion-title {
+  font-size: calc(var(--font-min) * 1.25);
+}
