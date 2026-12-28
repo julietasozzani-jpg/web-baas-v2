@@ -229,6 +229,35 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // Menú: marcar la sección visible mientras se hace scroll
+  const menuLinks = Array.from(document.querySelectorAll('.nav-link, .mobile-nav__link'));
+  const spyTargets = Array.from(
+    new Set(menuLinks.map((link) => link.getAttribute('href')).filter((href) => href.startsWith('#')))
+  )
+    .map((hash) => document.getElementById(hash.slice(1)))
+    .filter(Boolean);
+  let currentSectionId = '';
+
+  function updateCurrentLink() {
+    if (!spyTargets.length) return;
+    const line = (siteHeader ? siteHeader.offsetHeight : 0) + window.innerHeight * 0.25;
+    const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+    let current = spyTargets[0];
+    spyTargets.forEach((section) => {
+      if (section.getBoundingClientRect().top <= line) current = section;
+    });
+    if (atBottom) current = spyTargets[spyTargets.length - 1];
+    if (current.id === currentSectionId) return;
+    currentSectionId = current.id;
+
+    menuLinks.forEach((link) => {
+      const active = link.getAttribute('href') === `#${currentSectionId}`;
+      link.classList.toggle('is-current', active);
+      if (active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+
   function onScrollFrame() {
     const scrollY = window.scrollY;
     const docHeight = document.documentElement.scrollHeight - window.innerHeight;
@@ -243,6 +272,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     updateTableroExpansion();
     updateParallax();
+    updateCurrentLink();
     ticking = false;
   }
 

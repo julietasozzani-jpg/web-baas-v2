@@ -238,6 +238,16 @@ textarea {
   transform-origin: left;
 }
 
+.nav-link.is-current,
+.mobile-nav__link.is-current {
+  color: var(--gold-light);
+}
+
+.nav-link.is-current::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
 .header-actions {
   display: flex;
   align-items: center;
