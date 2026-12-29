@@ -1738,7 +1738,7 @@ textarea {
 }
 
 .tablero-element {
-  padding: 1.65rem;
+  padding: 1.65rem 1.1rem;
   background-color: rgba(33, 50, 80, 0.76);
   border: 1px solid rgba(199, 190, 147, 0.24);
   border-radius: 3px;
@@ -1747,9 +1747,11 @@ textarea {
   gap: 0.55rem;
 }
 
+/* Letras más juntas para que "02 · Indicadores" entre en un renglón */
 .tablero-element__kicker {
   font-size: max(var(--font-min), 0.875rem);
-  letter-spacing: 0.1em;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
   text-transform: uppercase;
   color: var(--gold-base);
 }
