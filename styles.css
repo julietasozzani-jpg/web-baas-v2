@@ -1766,7 +1766,16 @@ textarea {
   color: var(--neutral-sand);
 }
 
+/* Las líneas llegan a los mismos bordes que los cuatro bloques */
 .tablero-accordion-wrap {
+  max-width: none;
+}
+
+.tablero-accordion-wrap .accordion-title {
+  font-size: calc(var(--font-min) * 1.25);
+}
+
+.tablero-accordion-wrap .accordion-panel__inner p {
   max-width: 820px;
 }
 
