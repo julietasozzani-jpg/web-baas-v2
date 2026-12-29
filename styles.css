@@ -1906,6 +1906,70 @@ textarea {
   border-top: 1px solid var(--neutral-stone);
 }
 
+#preguntas.faq--photo {
+  background-color: var(--blue-night);
+  border-top: 1px solid color-mix(in srgb, var(--gold-base) 22%, transparent);
+}
+
+#preguntas.faq--photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: url("./Brand/baas_1431.jpg");
+  background-size: cover;
+  background-position: center 22%;
+  background-repeat: no-repeat;
+  filter: saturate(0.68) contrast(1.04);
+  pointer-events: none;
+}
+
+#preguntas.faq--photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--blue-night) 84%, transparent) 0%,
+    color-mix(in srgb, var(--blue-deep) 76%, transparent) 50%,
+    color-mix(in srgb, var(--blue-night) 92%, transparent) 100%
+  );
+  pointer-events: none;
+}
+
+#preguntas.faq--photo > .container {
+  position: relative;
+  z-index: 2;
+}
+
+#preguntas.faq--photo .segmented-tabs {
+  background-color: color-mix(in srgb, var(--blue-night) 72%, transparent);
+  border-color: color-mix(in srgb, var(--gold-base) 38%, transparent);
+  backdrop-filter: blur(8px);
+}
+
+#preguntas.faq--photo .segmented-tab {
+  color: var(--neutral-cream);
+}
+
+#preguntas.faq--photo .segmented-tab:hover {
+  color: var(--gold-light);
+}
+
+#preguntas.faq--photo .segmented-tab.is-active {
+  background-color: var(--gold-base);
+  color: var(--blue-night);
+}
+
+#preguntas.faq--photo .accordion-item {
+  border-color: color-mix(in srgb, var(--gold-base) 30%, transparent);
+}
+
+#preguntas.faq--photo .accordion-panel__inner p {
+  color: var(--neutral-cream);
+}
+
 .faq__header {
   display: flex;
   flex-direction: column;
