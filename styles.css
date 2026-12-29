@@ -1981,6 +1981,14 @@ textarea {
   color: var(--neutral-cream);
 }
 
+/* Las preguntas ocupan la mitad izquierda y no llegan a las dos figuras de la foto.
+   En celular conservan el ancho completo. */
+@media (min-width: 768px) {
+  #preguntas.faq--photo .accordion-stack {
+    width: 48%;
+  }
+}
+
 .faq__header {
   display: flex;
   flex-direction: column;
